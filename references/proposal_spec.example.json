@@ -1,0 +1,259 @@
+{
+  "client": {
+    "name": "VAVCI",
+    "market": "Dubai & UAE",
+    "date": "June 2026"
+  },
+  "agency": { "name": "whole. marketing" },
+  "cover": {
+    "eyebrow": "Paid-Media Growth Proposal",
+    "subtitle": "Competitor Intelligence &amp; Lead-Generation Blueprint",
+    "blurb": "A Meta-led, appointment-driven acquisition system for luxury bespoke menswear — supported by high-intent Google Search. Built for the Dubai &amp; UAE market."
+  },
+  "exec_summary": {
+    "kicker": "The Opportunity",
+    "headline": "A premium tailoring brand in a market that buys on trust — won by whoever books the most fittings.",
+    "paragraph": "VAVCI is a luxury bespoke menswear house in Jumeirah, Dubai — custom suits, ceremonial &amp; wedding wear, and Indian wedding couture. The category is <b>high-AOV, consultation-led, and emotionally driven</b>. The buyer journey runs through a <b>conversation</b> — a call, a WhatsApp chat, an in-store or at-home fitting — which makes VAVCI a near-perfect fit for an <b>appointment-setter funnel</b>.",
+    "callout": "Most Dubai competitors rely on <b>organic Instagram + word-of-mouth</b>. Very few run a disciplined, measurable lead-gen machine. <b>That gap is the opening.</b>",
+    "recommend_title": "What we recommend",
+    "recommend": [
+      "<b>Meta as the primary engine</b> — Lead Ads + Click-to-WhatsApp, fed to call &amp; chat appointment setters.",
+      "<b>Google Search as the intent layer</b> — capture people searching ‘bespoke tailor Dubai’, ‘wedding suit’, ‘sherwani’.",
+      "<b>Start at $5,000/mo ad spend</b>, split ~65% Meta / 35% Google, then scale on proven CPA.",
+      "<b>Video-first creative</b> — fitting process, fabric, and groom transformations outperform static."
+    ],
+    "stats_title": "The economics at a glance",
+    "stats": [
+      { "num": "125", "lbl": "leads/mo at $40 CPL on $5k spend" },
+      { "num": "30–40", "lbl": "sales/mo (base–strong case)" },
+      { "num": "$125–167", "lbl": "cost per acquisition (base–strong)" }
+    ],
+    "note": "Competitor ad-spend figures are <b>informed estimates</b> — Meta does not disclose spend for commercial advertisers. All other competitor facts are sourced from public web research and the Meta Ad Library."
+  },
+  "snapshot": {
+    "kicker": "Who We're Growing",
+    "headline": "VAVCI — ‘a connoisseur in men’s fashion’",
+    "blocks": [
+      { "t": "Positioning", "d": "Premium bespoke &amp; made-to-measure menswear. A 3,500 sq ft boutique in Umm Suqeim, Jumeirah — known for fashion-forward, decorative tailoring (velvet, embroidery, statement detailing)." },
+      { "t": "Core offers", "d": "Bespoke suits · ceremonial &amp; wedding tuxedos · Indian wedding couture (sherwanis, bandhgalas) · dress-down luxury · accessories. Corporate &amp; group packages." },
+      { "t": "How buyers convert", "d": "Consultation-led: in-store, virtual styling, and ‘We Come To You’ mobile appointments. Booking via phone, WhatsApp, email and an online portal — the contact surface a setter team thrives on." },
+      { "t": "Target audience", "d": "Affluent men &amp; expatriate communities in the UAE; grooms and wedding parties; corporate buyers seeking status and a perfect fit for milestone occasions." }
+    ],
+    "green_card": {
+      "t": "Why this brand is built for paid lead-gen",
+      "d": "High emotional intent + high AOV + a phone/WhatsApp-native sales motion = the ideal profile for Meta Lead Ads and Click-to-Chat campaigns backed by trained appointment setters. Every qualified conversation we manufacture has real commercial value."
+    }
+  },
+  "landscape": {
+    "kicker": "The Field — Three Tiers",
+    "headline": "Local rivals, regional couture, and global made-to-measure giants",
+    "local": {
+      "title": "Local — Dubai / UAE bespoke tailors",
+      "names": ["Knights & Lords", "M2M (Made2Measure)", "Parmar Tailors", "House of Tailors", "Don Fiorito", "The White Stripes", "Suited & Booted", "Collars & Cuffs"],
+      "note": "Direct competition for the same Dubai fitting buyer. Mostly organic-led; light, inconsistent paid funnels."
+    },
+    "regional": {
+      "title": "Regional — GCC + Indian wedding couture serving the UAE diaspora",
+      "names": ["Knot Standard (HQ Dubai)", "Manyavar", "SS Homme", "Raghavendra Rathore", "Aza Fashions", "Twamev", "Tarun Tahiliani", "Manish Malhotra"],
+      "note": "Compete hard for the high-AOV wedding/sherwani buyer — heavy, sophisticated Meta &amp; video advertisers, especially in season."
+    },
+    "world": {
+      "title": "World — global made-to-measure &amp; heritage",
+      "names": ["Suitsupply", "Indochino", "Hockerty", "Oliver Wicks", "Huntsman", "Anderson & Sheppard", "Gieves & Hawkes"],
+      "note": "Set the global creative &amp; funnel benchmark. Their proven playbooks are directly transferable to VAVCI."
+    },
+    "callout": "<b>Read on the field:</b> Local players under-invest in structured paid lead-gen; regional couture brands out-spend on brand video; global MTM brands have already proven the exact funnel we’re proposing. VAVCI can borrow the global playbook to dominate the local one."
+  },
+  "competitor_tiers": [
+    {
+      "tag": "Tier 1 · Local Intelligence",
+      "kicker": "Local — Dubai / UAE",
+      "heading": "Direct rivals: strong craft, weak funnels",
+      "rows": [
+        { "badge": "KL", "name": "Knights & Lords", "spend": "Est. Meta $3–8k/mo", "text": "Savile-Row-trained brothers; celebrity clients (Mike Tyson, Luis Fonsi); ~21K IG. <b>Angle:</b> heritage + celebrity proof. <b>Ads:</b> mostly organic Reels of fittings; occasional boosted posts." },
+        { "badge": "M2", "name": "M2M — Made2Measure", "spend": "Est. Meta $2–6k/mo", "text": "Jumeirah boutique, 25+ yrs, founder-led authority; formal + ethnic. <b>Angle:</b> master-craftsman trust. <b>Ads:</b> founder talking-head + fabric statics; WhatsApp CTAs." },
+        { "badge": "PT", "name": "Parmar Tailors", "spend": "Est. Meta $1–4k/mo", "text": "Heritage house (since 1956); wedding packages for groom + entourage. <b>Ads:</b> seasonal wedding-package statics &amp; carousels." },
+        { "badge": "HT", "name": "House of Tailors / Suited & Booted / White Stripes / Collars & Cuffs", "spend": "Est. $1–5k/mo each", "text": "Appointment-native cluster — booking via WhatsApp/IG, ‘home &amp; office’ / ‘We come to you’ angles. Closest to VAVCI’s model." }
+      ],
+      "takeaways_title": "What this means for VAVCI",
+      "takeaways": [
+        "Local rivals lean on <b>organic + referrals</b>; paid funnels are <b>inconsistent and unoptimised</b> — easy to out-system.",
+        "‘We come to you’ is a <b>recurring local angle</b> — VAVCI offers it; make it the hero of a lead ad.",
+        "VAVCI needs its own <b>signature proof asset</b> (clients, craftsmanship film)."
+      ]
+    },
+    {
+      "tag": "Tier 2 · Regional Intelligence",
+      "kicker": "Regional — GCC + Indian Couture",
+      "heading": "The high-AOV wedding battleground",
+      "rows": [
+        { "badge": "KS", "name": "Knot Standard", "spend": "Est. $20–60k/mo", "text": "American-owned, <b>HQ’d in Dubai</b>; showroom + online MTM from ~$500–800. <b>Ads:</b> polished product video + ‘book a fitting’ funnels — the most direct structural competitor to our plan." },
+        { "badge": "MV", "name": "Manyavar", "spend": "Est. $1M+/mo (in season)", "text": "400+ stores; celebrity ambassadors (Virat Kohli, Ranveer Singh). <b>Ads:</b> big-budget brand films + festive video; sets the emotional bar for groom marketing." },
+        { "badge": "SS", "name": "SS Homme · Raghavendra Rathore · Tahiliani / Malhotra", "spend": "Est. $10–80k/mo each", "text": "Designer couture grooms-wear. <b>Ads:</b> runway &amp; editorial video, celebrity-wedding content, DM/enquiry CTAs." },
+        { "badge": "AZ", "name": "Aza Fashions · Twamev (Reliance)", "spend": "Est. $50–150k/mo", "text": "E-commerce ethnic menswear with strong UAE targeting. <b>Ads:</b> performance catalogue + dynamic product video, aggressive seasonal pushes." }
+      ],
+      "takeaways_title": "What this means for VAVCI",
+      "takeaways": [
+        "The <b>sherwani / wedding</b> niche is where money and emotion concentrate — and where VAVCI is differentiated (bespoke vs. off-the-rack couture).",
+        "Match their <b>video storytelling</b>, but convert with a <b>local ‘come in for a fitting’</b> promise they can’t.",
+        "Plan budget <b>peaks around wedding seasons</b> (Oct–Mar)."
+      ]
+    },
+    {
+      "tag": "Tier 3 · Global Intelligence",
+      "kicker": "World — Global Made-to-Measure",
+      "heading": "The funnel we want already works — abroad",
+      "rows": [
+        { "badge": "IC", "name": "Indochino", "spend": "Est. $1–3M/mo", "text": "<b>The blueprint.</b> Editorial/advertorial Facebook ads → landing pages → ‘<b>schedule an appointment</b>’. One advertorial reportedly converted at <b>17.4%</b>. Online MTM + showroom — exactly VAVCI’s hybrid." },
+        { "badge": "SU", "name": "Suitsupply", "spend": "Est. $2–5M/mo", "text": "100+ stores incl. <b>Dubai (Mall of the Emirates)</b>; ~1M IG. <b>Ads:</b> cinematic, provocative brand video that earns reach &amp; PR + retail-traffic + e-com retargeting." },
+        { "badge": "HW", "name": "Hockerty / Oliver Wicks & Savile Row", "spend": "MTM $50–300k/mo; Savile Row minimal", "text": "Online MTM = performance machines (configurator + retargeting). Savile Row = PR/heritage-led, little paid — proof that prestige alone doesn’t fill a booking calendar; a system does." }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "tag": "Evidence · Global Benchmarks",
+      "kicker": "Pulled Live from the Meta Ad Library",
+      "heading": "Real global creatives — the bar to beat",
+      "intro": "Real, recently-running video ads pulled from Meta’s official Ad Library (Graph API v25.0) for the UAE market. They confirm the <b>video-first</b> pattern. <b>Press play / click any ad.</b>",
+      "creatives": [
+        { "type": "video", "ratio": "9/16", "brand": "Suitsupply", "meta": "Video · global", "caption": "‘The Perennial Suit — Luxury at €399.’ Price-led luxury positioning.", "poster": "suitsupply.jpg", "video": "suitsupply.mp4", "ad_id": "2037416263534556" },
+        { "type": "video", "ratio": "9/16", "brand": "Manyavar / Mohey", "meta": "Video · wedding", "caption": "Bridal couture on a grand staircase — aspirational wedding storytelling.", "poster": "manyavar2.jpg", "video": "manyavar2.mp4", "ad_id": "1774254987294648" },
+        { "type": "video", "ratio": "9/16", "brand": "Manyavar / Mohey", "meta": "Video · wedding", "caption": "Bride at a floral wedding stage — high-emotion ceremonial video.", "poster": "manyavar4.jpg", "video": "manyavar4.mp4", "ad_id": "848023991510521" },
+        { "type": "video", "ratio": "9/16", "brand": "Manyavar / Mohey", "meta": "Video · wedding", "caption": "Destination-wedding venue cinematics — context &amp; aspiration.", "poster": "manyavar1.jpg", "video": "manyavar1.mp4", "ad_id": "812982521851310" }
+      ],
+      "insight": {
+        "title": "What the real creatives confirm",
+        "items": [
+          "<b>Video dominates</b> the feed for both global menswear (Suitsupply) and wedding couture (Manyavar).",
+          "Winners lead with <b>emotion &amp; aspiration</b> — not dry product shots.",
+          "VAVCI’s gap: pair cinematic video with a <b>local ‘book your fitting’</b> lead funnel competitors here aren’t running."
+        ]
+      },
+      "note": "Source: Meta Ad Library (official API), UAE delivery, pulled June 2026. Videos are the real downloaded ad creatives."
+    },
+    {
+      "tag": "Evidence · UAE-Active Competitors",
+      "kicker": "Real Ads Running in the UAE Right Now",
+      "heading": "Who VAVCI actually competes with in-feed",
+      "intro": "We queried the Meta Ad Library for who is genuinely running tailoring/couture ads in the UAE. The <b>premium Dubai bespoke houses</b> (Knights &amp; Lords, M2M, VAVCI itself) <b>are not advertising on Meta at all</b> — the active players are <b>Indian &amp; Pakistani couture designers</b>:",
+      "creatives": [
+        { "type": "video", "ratio": "3/4", "brand": "Jatinmalik Couture", "meta": "26 ads · FB·IG·WA", "caption": "‘From concept to couture.’ Cinematic sherwani studio film.", "poster": "jatinmalik.jpg", "video": "jatinmalik.mp4", "ad_id": "992167296474298" },
+        { "type": "image", "ratio": "3/4", "brand": "Republic by Omar Farooq", "meta": "30 ads · FB·IG", "caption": "Clean sherwani product shot — traditional &amp; modern.", "poster": "omar.jpg", "ad_id": "1522078602994844" },
+        { "type": "video", "ratio": "3/4", "brand": "terziler_the_tailors", "meta": "9 ads · FB·IG", "caption": "‘Teri Meri Jodi.’ Real grooms in ivory sherwanis.", "poster": "terziler.jpg", "video": "terziler.mp4", "ad_id": "975769538299187" },
+        { "type": "video", "ratio": "3/4", "brand": "Ahsan Tariq Couture", "meta": "5 ads · FB·IG", "caption": "Celebrity-fronted groom couture — influencer face + embellishment.", "poster": "ahsan.jpg", "video": "ahsan.mp4", "ad_id": "1278002334388132" }
+      ],
+      "callout": "<b>The headline finding:</b> the high-end Dubai bespoke lane on Meta is <b>empty</b>. The only competitors buying attention are regional couture labels — strong on video, but <b>none offer VAVCI’s local, bespoke, ‘come in for a fitting’ promise.</b>",
+      "note": "Source: Meta Ad Library official API (Graph v25.0), ad_reached_countries = AE, pulled June 2026. Advertiser list verified by Page ID."
+    }
+  ],
+  "synthesis": {
+    "kicker": "From Research to Strategy",
+    "headline": "Five gaps VAVCI can exploit right now",
+    "gaps": [
+      { "title": "1 · The local lead-gen vacuum", "text": "Dubai rivals rely on organic IG + referrals. A disciplined Meta Lead-Ad + setter system is rare locally — first-mover advantage on <b>measurable booked fittings.</b>" },
+      { "title": "2 · The proven advertorial → appointment model is unused in Dubai", "text": "Indochino’s editorial-ad → ‘schedule an appointment’ funnel converts globally. Almost no Dubai tailor runs it. <b>Replicate it.</b>" },
+      { "title": "3 · Video beats static — and almost nobody local does it well", "text": "Fitting, fabric, and groom-transformation video is the global winner. VAVCI’s decorative craft is <b>made for video.</b>" },
+      { "title": "4 · The wedding / sherwani niche is high-AOV and emotion-rich", "text": "Regional couture brands prove demand. VAVCI’s <b>bespoke</b> angle plus a local fitting promise is a sharp wedge." },
+      { "title": "5 · High-intent Google demand is being left on the table", "text": "People search ‘bespoke tailor Dubai’, ‘wedding suit Dubai’, ‘sherwani tailor’. Few competitors defend these terms — cheap bottom-funnel <b>appointment requests</b> waiting to be captured.", "alt": true }
+    ]
+  },
+  "channels": {
+    "kicker": "Channel Selection",
+    "headline": "Two channels, one job: fill the fitting calendar",
+    "primary": {
+      "title": "Meta — the primary engine (≈65% of spend)",
+      "items": [
+        "<b>Objective:</b> Lead Ads (instant forms) + Click-to-WhatsApp for low-friction enquiries.",
+        "<b>Support:</b> call &amp; chat appointment setters convert leads → booked fittings within minutes.",
+        "<b>Creative:</b> video-first (fitting, fabric, groom transformation) + proof statics; advertorial → appointment pages.",
+        "<b>Audiences:</b> UAE affluent men 25–55, grooms/engaged, expat communities; lookalikes off closed-won; retarget engagers."
+      ]
+    },
+    "intent": {
+      "title": "Google Search — the high-intent layer (≈35% of spend)",
+      "items": [
+        "<b>Objective:</b> Lead-gen &amp; appointment requests from people actively searching the niche.",
+        "<b>Keyword themes:</b> ‘bespoke / custom suit Dubai’, ‘wedding suit / tuxedo Dubai’, ‘sherwani / bandhgala tailor’, competitor terms.",
+        "<b>Why it pairs:</b> Meta creates demand &amp; cheap volume; Search captures the ready-to-book bottom funnel at higher intent.",
+        "<b>Landing:</b> dedicated appointment-request pages per intent (wedding vs. business vs. ethnic)."
+      ]
+    },
+    "support": {
+      "title": "The supporting layer — setters &amp; speed-to-lead",
+      "items": [
+        "<b>Speed-to-lead under 5 minutes</b> is the biggest lever on the 80% answer assumption.",
+        "Call <b>and</b> chat (WhatsApp) setters — many UAE buyers prefer to chat first.",
+        "Script around <b>booking a fitting</b>, not selling a suit — the experience closes."
+      ]
+    }
+  },
+  "funnel": {
+    "kicker": "Funnel Math & Scenarios",
+    "ad_spend": 5000,
+    "split": "~65 / 35",
+    "intro": "Base assumptions from VAVCI: <b>$40 cost per lead</b>, <b>80% call/chat answer rate</b>, <b>30–40% purchase conversion of answered leads</b>. We model three scenarios by flexing CPL, answer rate, close rate and AOV.",
+    "scenarios": [
+      { "name": "Conservative", "cpl": 50, "answer": 0.75, "close": 0.20, "aov": 1200 },
+      { "name": "Base (client)", "cpl": 40, "answer": 0.80, "close": 0.30, "aov": 1500 },
+      { "name": "Strong", "cpl": 35, "answer": 0.85, "close": 0.40, "aov": 1800 }
+    ],
+    "callout": "<b>Even the conservative case returns 3.6× on ad spend.</b> At AOV $1,500 and a ~50–65% bespoke gross margin, the CPA is recovered on the very first order — every repeat &amp; referral after that is upside.",
+    "note": "Revenue is gross (pre-COGS). CPA = ad spend ÷ orders and excludes setter staffing &amp; creative. Biggest swing factors: <b>speed-to-lead</b> and <b>offer/creative quality</b>."
+  },
+  "assumptions": {
+    "kicker": "Plan at a Glance",
+    "headline": "Channel selection · minimum spend · CPA · AOV",
+    "channel": [
+      "<b>Meta (primary, ~65%):</b> Lead Ads + Click-to-WhatsApp → setters → booked fittings.",
+      "<b>Google Search (intent, ~35%):</b> high-intent keyword lead-gen; higher close, defends brand &amp; competitor terms.",
+      "<b>Sequencing:</b> launch both for signal; rebalance toward the lower blended CPA after 30 days."
+    ],
+    "min_spend": [
+      "<b>Recommended start: $5,000/mo</b> ($3,250 Meta / $1,750 Google) — enough to exit Meta’s learning phase &amp; hold Search.",
+      "<b>Absolute floor: ~$3,500/mo</b> — below this, data is too thin to optimise.",
+      "<b>Scale band: $5k → $15k+/mo</b> as CPA proves out; step up ~20–30% at a time.",
+      "Budget for <b>~50 conversions/optimisation event per week</b> on Meta."
+    ],
+    "cpa": [
+      "<b>Target CPA: $125–170</b> per order (base–strong).",
+      "<b>Tolerance ceiling: ~$300–350</b> — still profitable at AOV $1,200+.",
+      "CPL target <b>$35–50</b>; lead→sale <b>~20–32%</b>."
+    ],
+    "aov": [
+      "Single bespoke suit: <b>AED 4,000–8,000</b> (~$1,090–2,180).",
+      "Wedding / ceremonial &amp; sherwani: <b>AED 6,000–15,000+</b> (~$1,635–4,000+).",
+      "Groom party / corporate group: <b>AED 15,000–40,000+</b>.",
+      "<b>Modelled blended AOV: ~$1,500</b> — upside from multi-garment &amp; repeat."
+    ],
+    "note": "AOV ranges benchmarked from public Dubai bespoke/wedding pricing. VAVCI’s premium positioning sits in the upper band."
+  },
+  "recommendations": {
+    "kicker": "First 90 Days",
+    "headline": "How we launch &amp; prove it",
+    "phases": [
+      { "title": "Weeks 1–2 · Foundations", "items": [
+        "Set up Meta Lead Ads + Click-to-WhatsApp; install Conversions API &amp; offline-conversion upload for closed sales.",
+        "Build appointment-request landing pages (wedding / business / ethnic) with call + WhatsApp + form.",
+        "Stand up the setter playbook: <b>under-5-minute speed-to-lead</b>, call + chat scripts, booking calendar."
+      ]},
+      { "title": "Weeks 2–4 · Launch", "items": [
+        "Ship 6–9 creatives: founder/fitting video, groom-transformation reel, fabric macro, advertorial, proof statics.",
+        "Launch Google Search on high-intent + competitor terms with tight negatives.",
+        "Open at $5k/mo; hold for learning-phase stability before judging CPA."
+      ]},
+      { "title": "Weeks 5–12 · Optimise &amp; scale", "items": [
+        "Cut losing creative weekly; double down on winners; refresh before fatigue.",
+        "Rebalance Meta/Google toward the lower blended CPA; build lookalikes off closed-won.",
+        "Scale spend 20–30% per step once CPA holds inside the $125–170 band."
+      ]}
+    ],
+    "callout": "<b>The promise:</b> a measurable, scalable system that turns ad spend into booked fittings into bespoke orders — and a competitor edge the Dubai field currently isn’t building."
+  },
+  "closing": {
+    "headline": "Let’s fill VAVCI’s<br>fitting calendar.",
+    "paragraph": "Meta-led lead generation, high-intent Google Search, and a setter team built to book fittings — starting at $5,000/month and scaling on proven CPA.",
+    "tags": ["Lead Ads", "Click-to-WhatsApp", "Google Search", "Appointment Setters"],
+    "footer_line": "Competitor Intelligence &amp; Paid-Media Growth · VAVCI · Dubai &amp; UAE · June 2026"
+  }
+}

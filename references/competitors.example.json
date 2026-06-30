@@ -1,0 +1,32 @@
+{
+  "target_countries": ["SI"],
+  "ad_active_status": "ALL",
+  "max_ads_per_competitor": 30,
+  "max_media_downloads_per_competitor": 8,
+  "competitors": [
+    {
+      "name": "Tom Tailor",
+      "website": "https://www.tom-tailor.si",
+      "search_terms": "Tom Tailor",
+      "facebook_page_ids": [],
+      "tier": "global",
+      "notes": "International casual-wear benchmark; strong seasonal campaigns."
+    },
+    {
+      "name": "Mass Fashion",
+      "website": "https://www.mass-shoes.com",
+      "search_terms": "Mass",
+      "facebook_page_ids": [],
+      "tier": "regional",
+      "notes": "Footwear-led; watch for promo-heavy creative."
+    },
+    {
+      "name": "XYZ Local Boutique",
+      "website": "https://www.example-boutique.si",
+      "search_terms": "",
+      "facebook_page_ids": ["1234567890"],
+      "tier": "local",
+      "notes": "Use page_ids (more precise) since the brand name is generic."
+    }
+  ]
+}

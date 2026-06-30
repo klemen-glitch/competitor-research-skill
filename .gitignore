@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# client run output / generated artifacts — not part of the skill itself
+out/
+discovered_pages.json

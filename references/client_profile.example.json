@@ -1,0 +1,24 @@
+{
+  "client": {
+    "name": "Modna Hiša Lina",
+    "website": "https://www.modna-hisa-lina.si",
+    "facebook_page_id": "1000000000001",
+    "instagram_handle": "@modnahisalina",
+    "niche": "Women's fashion retail",
+    "primary_market": "SI",
+    "additional_markets": ["AT", "HR"],
+    "languages": ["sl", "de"],
+    "brand_voice": "Warm, aspirational, quality-focused; emphasizes Slovenian craftsmanship.",
+    "value_proposition": "Premium European fashion at mid-market prices.",
+    "target_audience": {
+      "primary": "Women 28-45, urban, mid-to-high income",
+      "secondary": "Gift buyers 45-60"
+    },
+    "key_products": ["Dresses", "Outerwear", "Accessories"],
+    "goals": [
+      "Understand competitor creative angles on Meta",
+      "Identify gaps in offer/seasonal messaging",
+      "Build a Q3 ad concept brief"
+    ]
+  }
+}

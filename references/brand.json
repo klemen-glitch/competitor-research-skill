@@ -1,0 +1,35 @@
+{
+  "brand": "whole.",
+  "source": "https://whole.marketing/",
+  "colors": {
+    "primary_deep_green": "#124E45",
+    "accent_lime": "#AEE57F",
+    "ink": "#0F172A",
+    "body_text": "#4B5563",
+    "bg_primary": "#FFFFFF",
+    "bg_alt": "#F6F4E9",
+    "hairline": "#E5E7EB",
+    "on_dark_text": "#FFFFFF"
+  },
+  "fonts": {
+    "family": "Inter",
+    "fallback": ["Helvetica", "Arial", "sans-serif"],
+    "weights": { "heading": 700, "subhead": 600, "body": 400 }
+  },
+  "shapes": {
+    "button": "fully-rounded pill (radius 9999)",
+    "card": "rounded corners, soft shadow"
+  },
+  "logo": { "type": "wordmark", "text": "whole.", "accent_dot": "#AEE57F" },
+  "slide_sequence": [
+    "cover", "agenda", "client_snapshot", "competitive_landscape",
+    "competitor_profile_each", "synthesis", "recommendations", "closing"
+  ],
+  "rules": [
+    "Use only the palette colors.",
+    "Inter everywhere; no mixed fonts.",
+    "Lime is an accent only, never body text.",
+    "Deep-green backgrounds use white text + lime accents.",
+    "Same slide sequence and master every time."
+  ]
+}
